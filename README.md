@@ -10,7 +10,7 @@
 
 ## Bảng Thông Số Thực Nghiệm Bếp Lễ & Định Mức Niêm Yết 2027
 
-| Hạng Mục / Gói Lễ | Định Lượng & Quy Cách Kỹ Thuật | Mức Giá Trước VAT | Mức Giá Gồm VAT 8% |
+| Hạng Mục / Gói Lễ | Định Lượng & Quy Cách Kỹ Thuật | Mức Giá Trước VAT | Mức Giá Gồm VAT tách 0%/5%/8%/10% |
 |---|---|---|---|
 | Phương Đông (Tay trái ban thờ) | Bên Tả (Thanh Long) | Bình hoa tươi (cúc kim cương, đồng tiền, sen, lay ơn) | Đón sinh khí mùa xuân đơm hoa, hương thơm thanh khiết dâng tiên tổ |
 | Phương Tây (Tay phải ban thờ) | Bên Hữu (Bạch Hổ) | Mâm ngũ quả tươi VietGAP (5 sắc Ngũ Hành tương sinh) | Kết trái viên mãn, thu hoạch tài lộc và phúc đức bền vững |
